@@ -1,11 +1,10 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Ratul Saha Roy — Software Developer, Technology Lead and Researcher" />
+  <img src="banner.png.png" width="100%" alt="Ratul Saha Roy — Software Developer, Technology Lead and Researcher" />
 </p>
 
 <p align="center">
-  <img src="banner.png.png" alt="Typing animation: Software Developer, Technology Leader and Researcher" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Software+Developer+%40+Kode+By+Kraft;Technology+Leadership+%26+Digital+Systems;Building+Software.+Exploring+AI.+Doing+Research." alt="Typing animation: Software Developer, Technology Leader and Researcher" />
 </p>
-
 <p align="center">
   <a href="https://ratul-saha-roy.pro.bd"><img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/ratul-saha-roy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
