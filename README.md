@@ -1,296 +1,324 @@
-<img width="1531" height="871" alt="image" src="https://github.com/user-attachments/assets/729c4491-8adc-4239-a111-21cb3cd352cf" /># Ratul Saha Roy
+# RATUL SAHA ROY
 
 \<p align="center">
-&#x20; \<img src="banner.png.png" width="100%" alt="Ratul Saha Roy — Software Developer, Technology Lead and Researcher" />
+&#x20; \<img src="banner.png.png" width="100%" alt="Ratul Saha Roy — Software Engineering, AI/ML and Research" />
 \</p>
 
 \<p align="center">
-&#x20; \<a href="[https://ratul-saha-roy.pro.bd/](https://ratul-saha-roy.pro.bd/)">Portfolio\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="[https://github.com/Ratul8863](https://github.com/Ratul8863)">GitHub\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="[https://linkedin.com/in/ratul-saha-roy](https://linkedin.com/in/ratul-saha-roy)">LinkedIn\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="mailto\:ratulroy8863\@gmail.com">Email\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="[https://ratul-saha-roy.pro.bd/doc/RATUL%20SAHA%20ROY_New_FS.pdf](https://ratul-saha-roy.pro.bd/doc/RATUL%20SAHA%20ROY_New_FS.pdf)">Resume\</a>
+&#x20; \<a href="[https://ratul-saha-roy.pro.bd](https://ratul-saha-roy.pro.bd)">PORTFOLIO\</a> \&nbsp; / \&nbsp;
+&#x20; \<a href="[https://github.com/Ratul8863](https://github.com/Ratul8863)">GITHUB\</a> \&nbsp; / \&nbsp;
+&#x20; \<a href="[https://linkedin.com/in/ratul-saha-roy](https://linkedin.com/in/ratul-saha-roy)">LINKEDIN\</a> \&nbsp; / \&nbsp;
+&#x20; \<a href="mailto\:ratulroy8863\@gmail.com">EMAIL\</a> \&nbsp; / \&nbsp;
+&#x20; \<a href="[https://ratul-saha-roy.pro.bd/doc/RATUL%20SAHA%20ROY_New_FS.pdf](https://ratul-saha-roy.pro.bd/doc/RATUL%20SAHA%20ROY_New_FS.pdf)">RESUME\</a>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Developer+%40+Kode+By+Kraft;Head+of+Technologies+%26+Digital+Systems;Full-Stack+Engineering+%7C+AI%2FML+%7C+Research;Turning+Ideas+Into+Working+Technology](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Software+Developer+%40+Kode+By+Kraft;Head+of+Technologies+%26+Digital+Systems;Full-Stack+Engineering+%7C+AI%2FML+%7C+Research;Turning+Ideas+Into+Working+Technology)" alt="Professional introduction" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=780&lines=Software+Developer+%40+Kode+By+Kraft;Technology+Leadership+%26+Digital+Systems;Building+Software.+Exploring+AI.+Doing+Research](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=15\&duration=3200\&pause=1100\&color=58A6FF\&center=true\&vCenter=true\&width=780\&lines=Software+Developer+%40+Kode+By+Kraft;Technology+Leadership+%26+Digital+Systems;Building+Software.+Exploring+AI.+Doing+Research)." alt="Introduction" />
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Ratul8863&style=flat-square&color=30363d&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Ratul8863\&style=flat-square\&color=30363d\&label=PROFILE+VIEWS)" alt="Profile views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/Ratul8863?style=flat-square&color=30363d&label=Followers](https://img.shields.io/github/followers/Ratul8863?style=flat-square\&color=30363d\&label=Followers)" alt="GitHub followers" />
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Ratul8863&style=flat-square&color=1F6FEB&label=VISITORS](https://komarev.com/ghpvc/?username=Ratul8863\&style=flat-square\&color=1F6FEB\&label=VISITORS)" alt="Profile visitors" />
 \</p>
 
----
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  ratul@github:~$ whoami                                      │
+│                                                              │
+│  Ratul Saha Roy                                               │
+│  Software Developer  |  Technology Lead  |  Researcher        │
+│                                                              │
+│  LOCATION    Sylhet, Bangladesh                               │
+│  EDUCATION   B.Sc. Computer Science & Engineering             │
+│  UNIVERSITY  Metropolitan University                          │
+│  WORK        Kode By Kraft                                    │
+│  INTERESTS   Software Engineering · AI/ML · Geospatial AI     │
+│                                                              │
+│  STATUS      Building, learning and researching.              │
+└──────────────────────────────────────────────────────────────┘
+```
 
-## About
+## 01 — About
 
-I'm Ratul Saha Roy, a Computer Science and Engineering student, software developer, and technology professional from Sylhet, Bangladesh.
+I'm a CSE student and software developer interested in building practical software and exploring the engineering behind intelligent systems.
 
-Currently, I work as a **Junior Software Developer at Kode By Kraft**, where I contribute to web applications, frontend development, backend functionality, API integrations, and production systems. I also serve as **Head of Technologies & Digital Systems**, working on technology initiatives and digital infrastructure.
+Currently, I'm working as a **Junior Software Developer at Kode By Kraft**, contributing to production web applications, frontend and backend development, API integrations and client projects. I also serve as **Head of Technologies & Digital Systems**, working across technology initiatives and digital infrastructure.
 
-My work sits at the intersection of software engineering and applied research. Alongside building web applications, I explore machine learning, climate data analysis, geospatial computing, remote sensing, and explainable AI.
+Outside software development, I spend time exploring machine learning, geospatial computing and environmental research. My research interests include climate data, remote sensing, predictive modelling and explainable AI.
 
-I'm particularly interested in using computational methods to solve practical problems, whether that's developing a useful software product or analysing environmental patterns through data.
+I enjoy working across disciplines, understanding how systems work and turning technical ideas into something useful.
 
-- 🎓 B.Sc. in Computer Science & Engineering — Metropolitan University.
-- 💻 Junior Software Developer at Kode By Kraft.
-- 🏢 Head of Technologies & Digital Systems.
-- 🔬 Published research in climate variability and hydrometeorological risks.
-- 🌍 Interested in AI/ML, GIS, Remote Sensing and Environmental Data Science.
-- 🚀 Interested in research collaborations and meaningful software projects.
+## 02 — Experience
 
----
+### Kode By Kraft
 
-## Professional Experience
+**Junior Software Developer** · `2025 – Present`
 
-### Junior Software Developer · Kode By Kraft
+- Developing and maintaining production web applications.
+- Building frontend interfaces with React, Next.js and JavaScript.
+- Working with Node.js, Express, databases and REST APIs.
+- Implementing authentication, third-party integrations and application workflows.
+- Collaborating on client requirements, development and deployment.
 
-`2025 – Present`
+### Technology Leadership
 
-- Develop and maintain web applications for real-world client requirements.
-- Build responsive interfaces using React, Next.js, JavaScript and modern frontend technologies.
-- Implement backend functionality, REST APIs, authentication and database integrations.
-- Work with application workflows, third-party services and payment integrations.
-- Collaborate with developers and designers throughout development and deployment.
+**Head of Technologies & Digital Systems**
 
-### Head of Technologies & Digital Systems
+- Contributing to organisational technology strategy and implementation.
+- Working on digital infrastructure, websites and software-driven systems.
+- Coordinating technology-related initiatives and technical workflows.
+- Translating organisational requirements into practical technical solutions.
 
-`Technology Leadership`
+## 03 — Education
 
-- Coordinate technology initiatives and digital system development.
-- Contribute to technical planning, software implementation and platform improvements.
-- Oversee website development and digital infrastructure.
-- Identify practical ways to improve organisational workflows through technology.
-
----
-
-## Education
-
-**Bachelor of Science (B.Sc.) in Computer Science & Engineering**
+**B.Sc. (Hons.) in Computer Science & Engineering**
 
 Metropolitan University, Sylhet, Bangladesh
 
-`July 2023 – Present` · Expected Graduation: `July 2027`
+| Detail              | Information                                 |
+| ------------------- | ------------------------------------------- |
+| Started             | July 2023                                   |
+| Expected graduation | July 2027                                   |
+| Batch               | 59                                          |
+| Academic focus      | Computer Science, Software Engineering & AI |
 
-**Academic Interests:** Data Structures & Algorithms, Software Engineering, Artificial Intelligence, Machine Learning and Computational Research.
+## 04 — Engineering Stack
 
----
+Technologies I use across development, experimentation and research.
 
-## Areas of Work
+**01. Application Development**
 
-| Area                   | Focus                                                                         |
-| ---------------------- | ----------------------------------------------------------------------------- |
-| Software Engineering   | Full-stack web applications, REST APIs, authentication and system development |
-| AI & Machine Learning  | Predictive modelling, intelligent applications and model interpretation       |
-| Geospatial Computing   | GIS, satellite imagery, spatial analysis and remote sensing                   |
-| Environmental Research | Climate variability, rainfall analysis and environmental monitoring           |
-| Technical Leadership   | Technology planning, team collaboration and digital infrastructure            |
-
----
-
-## Technology Stack
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,react,next,nodejs,express,html,css,tailwind&theme=dark](https://skillicons.dev/icons?i=js,ts,react,next,nodejs,express,html,css,tailwind\&theme=dark)" alt="Frontend and backend development" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,react,next,nodejs,express,html,css,tailwind&theme=dark](https://skillicons.dev/icons?i=js,react,next,nodejs,express,html,css,tailwind\&theme=dark)" alt="Application development stack" />
 \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase,python,c,cpp,java&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,firebase,python,c,cpp,java\&theme=dark)" alt="Programming languages and databases" />
+**02. Programming & Data**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp,java,mongodb,mysql,firebase&theme=dark](https://skillicons.dev/icons?i=python,c,cpp,java,mongodb,mysql,firebase\&theme=dark)" alt="Programming and database stack" />
 \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,githubactions,postman,vercel,netlify,figma&theme=dark](https://skillicons.dev/icons?i=git,github,docker,githubactions,postman,vercel,netlify,figma\&theme=dark)" alt="Development tools and platforms" />
+**03. Engineering Tools**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,githubactions,postman,vercel,netlify,figma&theme=dark](https://skillicons.dev/icons?i=git,github,docker,githubactions,postman,vercel,netlify,figma\&theme=dark)" alt="Engineering tools" />
 \</p>
 
-**Languages:** JavaScript, Python, C, C++, Java, SQL.
+| Domain      | Technologies                                           |
+| ----------- | ------------------------------------------------------ |
+| Frontend    | JavaScript, React, Next.js, Tailwind CSS               |
+| Backend     | Node.js, Express.js, REST APIs                         |
+| Database    | MongoDB, MySQL, Firebase                               |
+| Programming | Python, C, C++, Java                                   |
+| AI / ML     | Machine Learning, Predictive Modelling, Explainable AI |
+| Geospatial  | GIS, Remote Sensing, Satellite Data Analysis           |
+| DevOps      | Git, Docker, GitHub Actions, Postman                   |
+| Deployment  | Vercel, Netlify, Render                                |
 
-**Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS.
+## 05 — Selected Engineering Work
 
-**Backend:** Node.js, Express.js, REST APIs, authentication and integrations.
+A few projects representing different aspects of my development experience.
 
-**Database:** MongoDB, MySQL, Firebase.
+### 01 / The Peptide Journey
 
-**AI & Research:** Machine Learning, Python, GIS, Remote Sensing, Climate Data Analysis and Geospatial Computing.
+**E-Commerce · Full-Stack Development**
 
-**Tools & Platforms:** Git, GitHub, Docker, GitHub Actions, Postman, Vercel, Netlify and Render.
-
----
-
-## Selected Projects
-
-A selection of software products, client projects and platforms I've worked on.
-
-### 01. The Peptide Journey
-
-**Full-Stack E-Commerce Platform**
-
-A full-stack e-commerce application with a custom storefront, authentication, guest checkout, inventory reservation and payment workflows.
+A full-stack e-commerce application featuring a custom storefront, authentication, guest checkout, inventory reservation and payment workflows.
 
 `Next.js` `TypeScript` `MongoDB` `Auth.js`
 
-[Live Project](https://peptide.up.railway.app/giveaway) · [Portfolio](https://ratul-saha-roy.pro.bd/projects)
-
-### 02. MK Heating
-
-**Business Website & Local SEO**
-
-A responsive business website for a heating and plumbing company, with service-focused pages, location-specific content and conversion-oriented navigation.
-
-`Next.js` `React` `Tailwind CSS`
-
-[Live Website](https://www.boilerserviceeastlondon.co.uk/) · [Portfolio](https://ratul-saha-roy.pro.bd/projects)
-
-### 03. AJ Cleaning London
-
-**Marketing Website & UI Development**
-
-A business website developed from a Figma redesign, featuring reusable UI patterns, service pages, location pages and interactive elements.
-
-`HTML` `CSS` `JavaScript` `Matter.js`
-
-[Live Website](https://aj-cleaning-london.vercel.app/) · [Portfolio](https://ratul-saha-roy.pro.bd/projects)
-
-### 04. GroundRoots Initiative
-
-**Community Platform**
-
-A digital platform for a youth community organisation, including a public website, online shop and Academy Tracker.
-
-`React` `Vite` `Express.js` `Stripe`
-
-[Live Website](https://groundroots.org) · [Portfolio](https://ratul-saha-roy.pro.bd/projects)
-
-### 05. EMS Logistics UK
-
-**Corporate Web Platform**
-
-A multi-page corporate website covering logistics services, partnerships, careers and quote requests.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS`
-
-[Live Website](https://www.emslogistics.co.uk/) · [Portfolio](https://ratul-saha-roy.pro.bd/projects)
-
-### 06. As-Subah Outreach
-
-**Fundraising & Donation Platform**
-
-A full-stack platform supporting fundraising campaigns, donation workflows, payment integrations and administrative operations.
-
-`React` `Express.js` `MongoDB` `Stripe`
-
-[Live Website](https://assubahoutreach.com) · [Portfolio](https://ratul-saha-roy.pro.bd/projects)
-
-### 07. Jubileean Football Fest
-
-**Sports Platform & Real-Time Application**
-
-A tournament management platform featuring team and player information, fixtures, leaderboards and real-time functionality.
-
-`React` `Vite` `Node.js` `Express.js` `MongoDB` `Socket.IO`
-
-[Live Website](https://jubileean-football-fest.vercel.app/) · [Portfolio](https://ratul-saha-roy.pro.bd/projects)
-
-\<p align="center">
-&#x20; \<a href="[https://ratul-saha-roy.pro.bd/projects](https://ratul-saha-roy.pro.bd/projects)">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW_ALL_PROJECTS-58A6FF?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/VIEW_ALL_PROJECTS-58A6FF?style=for-the-badge\&labelColor=0D1117)" alt="Explore all projects" />
-&#x20; \</a>
-\</p>
+[Live Application ↗](https://peptide.up.railway.app/giveaway) · [Project Details ↗](https://ratul-saha-roy.pro.bd/projects)
 
 ---
 
-## Research & Publications
+### 02 / MK Heating
 
-My research interests focus on applying computational methods, statistical analysis and machine learning to environmental and geospatial problems.
+**Business Platform · Frontend Engineering**
+
+A business website for a UK heating and plumbing company, featuring service pages, location-specific content and conversion-focused navigation.
+
+`Next.js` `React` `Tailwind CSS`
+
+[Visit Website ↗](https://www.boilerserviceeastlondon.co.uk/) · [Project Details ↗](https://ratul-saha-roy.pro.bd/projects)
+
+---
+
+### 03 / AJ Cleaning London
+
+**Web Development · Interactive UI**
+
+A responsive marketing website developed from a Figma redesign, with reusable UI patterns, service pages, location pages and interactive Matter.js elements.
+
+`HTML` `CSS` `JavaScript` `Matter.js`
+
+[Visit Website ↗](https://aj-cleaning-london.vercel.app/) · [Project Details ↗](https://ratul-saha-roy.pro.bd/projects)
+
+---
+
+### 04 / GroundRoots Initiative
+
+**Community Platform · Full-Stack Development**
+
+A digital platform for a London youth community organisation, combining a public website, Stripe-powered shop and Academy Tracker.
+
+`React` `Vite` `Express.js` `Stripe`
+
+[Visit Website ↗](https://groundroots.org) · [Project Details ↗](https://ratul-saha-roy.pro.bd/projects)
+
+---
+
+### 05 / EMS Logistics UK
+
+**Corporate Web Platform**
+
+A multi-page corporate platform covering logistics services, partnerships, careers and quote requests.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS`
+
+[Visit Website ↗](https://www.emslogistics.co.uk/) · [Project Details ↗](https://ratul-saha-roy.pro.bd/projects)
+
+---
+
+### 06 / As-Subah Outreach
+
+**Fundraising · Payment Integration**
+
+A full-stack outreach platform supporting fundraising campaigns, donation workflows, payment integrations and administrative operations.
+
+`React` `Express.js` `MongoDB` `Stripe`
+
+[Visit Website ↗](https://assubahoutreach.com) · [Project Details ↗](https://ratul-saha-roy.pro.bd/projects)
+
+---
+
+### 07 / Jubileean Football Fest
+
+**Sports Technology · Real-Time Systems**
+
+A football tournament platform with team and player information, fixtures, leaderboards and real-time functionality.
+
+`React` `Vite` `Node.js` `MongoDB` `Socket.IO`
+
+[Visit Website ↗](https://jubileean-football-fest.vercel.app/) · [Project Details ↗](https://ratul-saha-roy.pro.bd/projects)
+
+\<p align="center">
+&#x20; \<a href="[https://ratul-saha-roy.pro.bd/projects](https://ratul-saha-roy.pro.bd/projects)">
+&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE_MORE_PROJECTS-1F6FEB?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/EXPLORE_MORE_PROJECTS-1F6FEB?style=for-the-badge\&labelColor=0D1117)" alt="Explore projects" />
+&#x20; \</a>
+\</p>
+
+## 06 — Research & Publications
+
+My research interests lie in the intersection of environmental science, statistical computing, machine learning and geospatial analysis.
 
 ### Published Research
 
 **Spatiotemporal Analysis of Climate Variability, Thunderstorm Dynamics and Hydrometeorological Risks in Bangladesh's Haor Basin**
 
-Published in *Discover Environment*.
+\<sub>JOURNAL · DISCOVER ENVIRONMENT\</sub>
 
-The research investigates climate variability, thunderstorm dynamics and hydrometeorological risks across Bangladesh's Haor Basin using climate and lightning observations, statistical analysis and geospatial techniques.
+Research investigating climate variability, thunderstorm dynamics and hydrometeorological risks across Bangladesh's Haor Basin.
 
-**Research methods and data:**
+**Data & Methodology**
 
-- NASA POWER climate data (2000–2024).
+- NASA POWER climate observations (2000–2024).
 - World Wide Lightning Location Network (WWLLN) observations (2013–2024).
-- GIS-based spatial analysis.
+- Geographic Information Systems (GIS).
 - Principal Component Analysis (PCA).
 - Hierarchical Clustering Analysis (HCA).
 - Mann–Kendall trend analysis and Sen's slope.
-- Negative binomial modelling.
+- Negative binomial statistical modelling.
 
-**Publication:** [https://doi.org/10.1007/s44274-026-01172-7](https://doi.org/10.1007/s44274-026-01172-7)
+**Publication DOI:** [10.1007/s44274-026-01172-7](https://doi.org/10.1007/s44274-026-01172-7)
 
-### Current Research Interests
+### Research Interests
 
-- Machine learning for rainfall prediction and climate analysis.
-- Explainable AI and interpretable predictive modelling.
-- Geospatial AI and satellite-based environmental monitoring.
-- Remote sensing and land-cover change analysis.
-- Spatiotemporal modelling and environmental impact assessment.
+```python
+research_interests = [
+    "Machine Learning & Neural Networks",
+    "Geospatial AI & Remote Sensing",
+    "Climate Prediction & Environmental Analytics",
+    "Explainable AI & Model Interpretability",
+    "Satellite Imagery & Land-cover Analysis",
+    "Spatiotemporal Modelling"
+]
+```
 
-**Research goal:** Developing reliable, interpretable and data-driven methods that connect machine learning, software engineering and environmental science.
+I'm particularly interested in research that combines real-world datasets, computational methods and interpretable models to address environmental and geographical problems.
 
----
+## 07 — Leadership & Achievements
 
-## Achievements & Recognition
+### Selected Recognition
 
-| Competition / Programme                     | Recognition                     |
-| ------------------------------------------- | ------------------------------- |
-| Hult Prize at Metropolitan University, 2026 | On-Campus Champion              |
-| The Infinity AI BuildFest, 2026             | Finalist                        |
-| MillionX AI Build-a-Thon, 2026              | Top 60 Finalist                 |
-| NASA Space Apps Challenge, 2025             | 2nd Runner-Up — Sylhet Regional |
-| InnovateX Hackathon, 2025                   | Top 50 Finalist                 |
-| Intra-MU Debating Competition, 2025         | Runner-Up                       |
-| Programming Hero, 2025                      | Black Belt Web Developer        |
+| Year | Competition / Programme              | Result                         |
+| ---- | ------------------------------------ | ------------------------------ |
+| 2026 | Hult Prize — Metropolitan University | On-Campus Champion             |
+| 2026 | The Infinity AI BuildFest            | Finalist                       |
+| 2026 | MillionX AI Build-a-Thon             | Top 60 Finalist                |
+| 2025 | NASA Space Apps Challenge            | 2nd Runner-Up, Sylhet Regional |
+| 2025 | InnovateX Hackathon                  | Top 50 Finalist                |
+| 2025 | Intra-MU Debating Competition        | Runner-Up                      |
+| 2025 | Programming Hero                     | Black Belt Web Developer       |
 
----
+### Selected Leadership Experience
 
-## Leadership & Community Involvement
+**Metropolitan University Inter-University AI Builders Hackathon 2026**
 
-### Metropolitan University Inter-University AI Builders Hackathon 2026
+`Overall Organizing Lead`
 
-**Overall Organizing Lead**
+Led the organisation of a 24-hour inter-university AI hackathon, powered by PHITRON and organised by MU CSE Society as part of MU CSE Fest 2026.
 
-Led the organisation of a 24-hour inter-university AI hackathon at Metropolitan University, powered by PHITRON and organised by MU CSE Society as part of MU CSE Fest 2026.
+Contributed to planning, participant coordination, organising-team management and competition operations.
 
-Contributed to event planning, participant coordination, team management, competition operations and overall execution.
+**EcoScrap — Hult Prize**
 
-### EcoScrap — Hult Prize
+`Chief Technology Officer`
 
-**Chief Technology Officer**
+Worked on technical direction, software architecture and technology development for a circular-economy initiative.
 
-Contributed to the technical direction, system architecture and software development of a circular-economy initiative.
+**EarthSync — InnovateX Hackathon**
 
-### Metropolitan University Geography & Astronomical Society
+`Team Leader`
 
-Contributed to university-level academic, technical and community initiatives.
+Coordinated the team's technical collaboration and project development.
 
-### EarthSync — InnovateX Hackathon
+## 08 — GitHub Activity
 
-**Team Leader**
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Ratul8863&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Ratul8863\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&icon_color=58A6FF\&text_color=C9D1D9\&rank_icon=github)" alt="GitHub statistics" />   \<img width="49%" src="[https://streak-stats.demolab.com?user=Ratul8863&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E](https://streak-stats.demolab.com?user=Ratul8863\&hide_border=true\&background=0D1117\&ring=58A6FF\&fire=58A6FF\&currStreakLabel=58A6FF\&sideLabels=C9D1D9\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=8B949E)" alt="GitHub contribution streak" /> \</p>
 
-Coordinated technical collaboration and project development during the competition.
+\<p align="center">   \<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ratul8863&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Ratul8863\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&text_color=C9D1D9)" alt="Most used languages" /> \</p>
 
----
+\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Ratul8863&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ratul8863\&bg_color=0D1117\&color=C9D1D9\&line=58A6FF\&point=FFFFFF\&area=true\&hide_border=true)" alt="GitHub contribution activity" /> \</p>
 
-## GitHub Analytics
+## 09 — Beyond the Code
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Ratul8863&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=Ratul8863\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&icon_color=58A6FF\&text_color=C9D1D9)" height="165" alt="GitHub statistics" />   \<img src="[https://streak-stats.demolab.com?user=Ratul8863&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E](https://streak-stats.demolab.com?user=Ratul8863\&hide_border=true\&background=0D1117\&ring=58A6FF\&fire=58A6FF\&currStreakLabel=58A6FF\&sideLabels=C9D1D9\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=8B949E)" height="165" alt="GitHub contribution streak" /> \</p>
+Outside day-to-day development, I enjoy:
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ratul8863&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Ratul8863\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&text_color=C9D1D9)" height="145" alt="Most used programming languages" /> \</p>
+- Exploring new technologies and understanding how systems work.
+- Competitive programming and problem-solving.
+- Working with research datasets and geospatial tools.
+- Participating in hackathons and technology communities.
+- Collaborating with people who enjoy building things.
 
----
+## 10 — Get in Touch
 
-## Let's Connect
+Interested in software engineering, research collaborations, AI-driven applications or working on something interesting?
 
-I'm always interested in connecting with developers, researchers and people working on meaningful technology.
+I'm always happy to connect.
 
-Whether it's a software engineering project, an AI-driven application, a research collaboration or an interesting technical discussion, feel free to reach out.
+\<p align="center">
+&#x20; \<a href="[https://ratul-saha-roy.pro.bd](https://ratul-saha-roy.pro.bd)">
+&#x20;   \<img src="[https://img.shields.io/badge/WEBSITE-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117](https://img.shields.io/badge/WEBSITE-58A6FF?style=for-the-badge\&logo=googlechrome\&logoColor=white\&labelColor=0D1117)" alt="Website" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/ratul-saha-roy](https://linkedin.com/in/ratul-saha-roy)">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-58A6FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117](https://img.shields.io/badge/LINKEDIN-58A6FF?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=0D1117)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:ratulroy8863\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-58A6FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117](https://img.shields.io/badge/EMAIL-58A6FF?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=0D1117)" alt="Email" />
+&#x20; \</a>
+\</p>
 
-\<p align="center">   \<a href="[https://ratul-saha-roy.pro.bd/](https://ratul-saha-roy.pro.bd/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-58A6FF?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-58A6FF?style=for-the-badge\&labelColor=0D1117)" alt="Portfolio" />   \</a>   \<a href="mailto\:ratulroy8863\@gmail.com">     \<img src="[https://img.shields.io/badge/EMAIL-Get%20In%20Touch-C9D1D9?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/EMAIL-Get%20In%20Touch-C9D1D9?style=for-the-badge\&labelColor=0D1117)" alt="Email" />   \</a> \</p>
-
-\<p align="center">   \<sub>Build. Learn. Research. Improve.\</sub> \</p>
+\<p align="center">
+&#x20; \<sub>Ratul Saha Roy · Sylhet, Bangladesh\</sub>
+&#x20; \<br/>
+&#x20; \<sub>Engineering software. Exploring intelligence. Understanding the world through data.\</sub>
+\</p>
