@@ -1,4 +1,4 @@
-# Ratul Saha Roy
+<img width="1531" height="871" alt="image" src="https://github.com/user-attachments/assets/729c4491-8adc-4239-a111-21cb3cd352cf" /># Ratul Saha Roy
 
 \<p align="center">
 &#x20; \<img src="banner.png.png" width="100%" alt="Ratul Saha Roy — Software Developer, Technology Lead and Researcher" />
