@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Software+Developer+%40+Kode+By+Kraft;Technology+Leadership+%26+Digital+Systems;Building+Software.+Exploring+AI.+Doing+Research." alt="Typing animation: Software Developer, Technology Leader and Researcher" />
+  <img src="banner.png.png" alt="Typing animation: Software Developer, Technology Leader and Researcher" />
 </p>
 
 <p align="center">
